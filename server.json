@@ -1,0 +1,37 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.zhiyuanvision-lang/scorelens-essay",
+  "title": "Shenlun Essay Grading & Feedback · ScoreLens",
+  "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each.",
+  "version": "0.1.0",
+  "websiteUrl": "https://zhiyuanv.com/scorelens.html",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/shenlun-essay-grading-scorelens/main/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/zhiyuanvision-lang/shenlun-essay-grading-scorelens",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "shenlun-essay-grading-scorelens-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}

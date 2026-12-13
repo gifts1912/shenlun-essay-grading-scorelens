@@ -1,0 +1,82 @@
+{
+  "name": "scorelens",
+  "displayName": "Shenlun Essay Grading & Feedback · ScoreLens",
+  "displayNameShort": "Essay Grading · ScoreLens",
+  "displayNameZh": "申论批改与采分点分析 · ScoreLens",
+  "displayNameMiniZh": "申论批改·ScoreLens",
+  "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams.",
+  "descriptionZh": "申论批改与采分点分析：从给定材料抽出采分点并标出处，逐条判断作答命中、部分命中或遗漏，检查字数和结构，批注写回 Word，失分点存进本机档案；用于公务员考试和公考申论练习，结果为参考评分。",
+  "capabilities": [
+    "Extract scoring points from the given materials, each quoting its source passage word for word",
+    "Mark every scoring point in your answer as hit, partial or missed",
+    "Check word count, numbering and structure by question type, with comments written into your Word answer",
+    "Keep a running log of missed points to show your weak question types",
+    "Files are read and annotated on your computer; only the named materials and your answer reach your model, with personal details masked"
+  ],
+  "capabilitiesZh": [
+    "从给定材料抽出采分点，每条都逐字回指材料原文",
+    "逐条判断作答对每个采分点是命中、部分命中还是遗漏",
+    "按题型检查字数、分条和结构，批注写回你的 Word 作答",
+    "持续累积失分档案，看出自己的薄弱题型",
+    "文件在本机解析和写批注；交给模型的只有题干点名的材料和作答，个人信息先换成代号"
+  ],
+  "keywords": [
+    "申论批改",
+    "申论",
+    "采分点",
+    "公考",
+    "公务员考试",
+    "考公",
+    "申论答案",
+    "essay grading",
+    "shenlun",
+    "essay",
+    "civil service exam",
+    "exam prep",
+    "scoring points",
+    "feedback",
+    "deepseek",
+    "mcp",
+    "scorelens",
+    "归纳概括",
+    "申论失分",
+    "粉笔"
+  ],
+  "coreTerms": [
+    "essay"
+  ],
+  "githubTopics": [
+    "essay",
+    "essay-grading",
+    "shenlun",
+    "civil-service-exam",
+    "exam-prep",
+    "education",
+    "feedback",
+    "scoring",
+    "writing",
+    "chinese",
+    "docx",
+    "rubric",
+    "productivity",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/scorelens.html",
+  "repository": "https://github.com/zhiyuanvision-lang/shenlun-essay-grading-scorelens",
+  "packageNames": {
+    "harness": "dsh-shenlun-essay-grading-scorelens",
+    "mcp": "shenlun-essay-grading-scorelens-mcp"
+  },
+  "category": "productivity"
+}
