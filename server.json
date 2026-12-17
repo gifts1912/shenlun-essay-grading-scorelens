@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/scorelens",
   "title": "Shenlun Essay Grading & Feedback · ScoreLens",
   "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "websiteUrl": "https://zhiyuanv.com/scorelens.html",
   "icons": [
     {
@@ -12,14 +12,14 @@
     }
   ],
   "repository": {
-    "url": "https://gitlab.com/zhiyuanv/ScoreLens",
-    "source": "gitlab"
+    "url": "https://github.com/gifts1912/shenlun-essay-grading-scorelens",
+    "source": "github"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "shenlun-essay-grading-scorelens-mcp",
-      "version": "0.1.2",
+      "version": "0.1.3",
       "transport": {
         "type": "stdio"
       },
