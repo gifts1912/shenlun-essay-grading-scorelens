@@ -1,0 +1,68 @@
+{
+  "name": "dsh-shenlun-essay-grading-scorelens",
+  "version": "0.1.4",
+  "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams.",
+  "homepage": "https://zhiyuanv.com/scorelens.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "申论批改",
+    "申论",
+    "采分点",
+    "公考",
+    "公务员考试",
+    "考公",
+    "申论答案",
+    "essay grading",
+    "shenlun",
+    "essay",
+    "civil service exam",
+    "exam prep",
+    "scoring points",
+    "feedback",
+    "deepseek",
+    "mcp",
+    "scorelens",
+    "归纳概括",
+    "申论失分",
+    "粉笔"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
