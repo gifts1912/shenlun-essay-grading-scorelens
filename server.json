@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/scorelens",
   "title": "Shenlun Essay Grading & Feedback · ScoreLens",
-  "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each.",
-  "version": "0.1.4",
+  "description": "Shenlun essay grading: extract scoring points from the given materials, mark each hit or missed.",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/scorelens.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "shenlun-essay-grading-scorelens-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },

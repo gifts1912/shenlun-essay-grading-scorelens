@@ -1,6 +1,6 @@
 {
   "name": "dsh-shenlun-essay-grading-scorelens",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams.",
   "homepage": "https://zhiyuanv.com/scorelens.html",
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
