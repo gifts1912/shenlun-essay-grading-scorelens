@@ -2,24 +2,37 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- Whole exam papers: when the materials file also contains the questions, ScoreLens now separates them, including text copied from a web page or a PDF, where lines are broken or run together. The panel lists the questions it found so you can pick one with a click; in chat or on the command line, "第2题" (question 2) is enough.
+- Copied text: paragraphs broken at every line end are joined again, so quotes that cross a line are found. Look-alike characters that PDFs use for some Chinese characters are read as the normal ones.
+- Word count follows the answer sheet: punctuation takes a cell, two digits or letters share one, and Word's automatic numbering is counted. The number of 25-cell rows is shown too.
+- Word answers: automatic numbering is recognised as list items, text boxes are read, and comments still land on the exact sentence when it is split across several formatted pieces.
+- Format checks raise far fewer false alarms: a question that asks for one paragraph is no longer told to use a list, and two levels of numbering are no longer reported as skipped numbers.
+- Quotes: straight and curly quotation marks and different dashes count as the same text; changed words are still rejected. 三成 and 30% count as the same number.
+- When a point is marked missed, the similar sentence shown for a second look is found by meaning as well as wording (for example "short of staff" and "only two cooks").
+- Privacy: more ways of writing names and exam numbers are masked before anything reaches your model, and names inside file names are left out. Saved sessions and the weak-point log can only be read by your own user account on this computer.
+- English: messages, comments, reports, CSV and file names are in English when the panel is in English.
+- Panel: buttons show progress and cannot be pressed twice, missing fields are pointed out, the message for your model and the report can be copied with one click, and the panel fits a very narrow sidebar and the dark theme.
+- Fixed: comment times in Word were 8 hours early in China. They are now your local time.
+- Fixed: messages for a missing file, a folder, a PDF renamed to .docx and an over-long file now say what is wrong and what the limit is.
+
 ## 0.1.9 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.8 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.7 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.6 (2026-12-17)
 
