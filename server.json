@@ -3,7 +3,7 @@
   "name": "com.zhiyuanv/scorelens",
   "title": "Shenlun Essay Grading & Feedback · ScoreLens",
   "description": "Shenlun essay grading: extract scoring points from the given materials, mark each hit or missed.",
-  "version": "0.1.11",
+  "version": "0.1.12",
   "websiteUrl": "https://zhiyuanv.com/scorelens.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "shenlun-essay-grading-scorelens-mcp",
-      "version": "0.1.11",
+      "version": "0.1.12",
       "transport": {
         "type": "stdio"
       },
