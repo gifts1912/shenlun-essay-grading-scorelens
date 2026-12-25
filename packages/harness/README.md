@@ -11,3 +11,5 @@ Grade Shenlun (申论) short answers by scoring points inside DeepSeek Harness:
 Files are read and written on your computer. Only the materials the question names and your answer go to your model, with names, exam numbers, phone numbers and similar data replaced by tokens. Results are reference scores, not official marking.
 
 https://zhiyuanv.com/scorelens.html
+
+To open it without a file, click “+” in the right sidebar and pick the **ScoreLens** card.
