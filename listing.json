@@ -4,9 +4,9 @@
   "displayNameShort": "Essay Grading · ScoreLens",
   "displayNameZh": "申论批改与采分点分析 · ScoreLens",
   "displayNameMiniZh": "申论批改·ScoreLens",
-  "description": "Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams.",
-  "descriptionZh": "申论批改与采分点分析：从给定材料抽出采分点并标出处，逐条判断作答命中、部分命中或遗漏，检查字数和结构，批注写回 Word，失分点存进本机档案；用于公务员考试和公考申论练习，结果为参考评分。",
-  "githubDescription": "Shenlun essay grading plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 申论批改与采分点分析插件：extract scoring points from the materials, mark hits, partial hits and misses, comment in Word. Reference scoring for China's civil service exam.",
+  "description": "Shenlun essay grading for civil service exam prep: extract scoring points from materials with sources, check hit or missed points, word count and structure, and write feedback comments to Word locally.",
+  "descriptionZh": "申论批改与采分点分析：辅助考公与公务员考试归纳概括练习，从材料抽采分点核对申论答案命中与申论失分，检查字数结构并将批注写回Word存本机档案；结果为参考评分。",
+  "githubDescription": "Shenlun Essay Grading & Feedback · ScoreLens for DeepSeek Harness, Cursor & Claude Code. 申论批改与采分点分析：辅助考公与公务员考试归纳概括练习，从材料抽采分点核对申论答案命中与申论失分，检查字数结构并将批注写回Word存本机档案；结果为参考评分。",
   "capabilities": [
     "Extract scoring points from the given materials, each quoting its source passage word for word",
     "Mark every scoring point in your answer as hit, partial or missed",
