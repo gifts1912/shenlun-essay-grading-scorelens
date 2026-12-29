@@ -1,6 +1,6 @@
 # Shenlun Essay Grading & Feedback · ScoreLens
 
-Shenlun essay grading: extract scoring points from the given materials with sources, mark each hit, partial or missed, check word count and structure, comment in Word, and log lost points locally. Reference scoring for civil service exams.
+Shenlun essay grading for civil service exam prep: extract scoring points from materials with sources, check hit or missed points, word count and structure, and write feedback comments to Word locally.
 
 ## Features
 
