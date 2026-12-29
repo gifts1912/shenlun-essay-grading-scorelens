@@ -2,6 +2,8 @@
 
 Shenlun essay grading for civil service exam prep: extract scoring points from materials with sources, check hit or missed points, word count and structure, and write feedback comments to Word locally.
 
+![ScoreLens Live UI Demo](https://www.zhiyuanv.com/gifs/demo-scorelens-en.gif)
+
 ## Features
 
 - Extract scoring points from the given materials, each quoting its source passage word for word
@@ -13,6 +15,8 @@ Shenlun essay grading for civil service exam prep: extract scoring points from m
 # 申论批改与采分点分析 · ScoreLens
 
 按采分点批改申论小题：从给定资料抽出采分点并标出处，逐条判断你的作答是命中、部分命中还是遗漏，检查字数、分条和结构，批注写回 Word，没拿全分的采分点记进本机的失分档案。结果为参考评分：采分点由你正在用的模型从材料里抽取，和官方参考答案、阅卷细则可能有出入。
+
+![申论批改·ScoreLens 真实界面演示](https://www.zhiyuanv.com/gifs/demo-scorelens-zh.gif)
 
 ## 能做什么
 
