@@ -1,6 +1,6 @@
 {
   "name": "dsh-shenlun-essay-grading-scorelens",
-  "version": "0.1.22",
+  "version": "0.1.23",
   "description": "Shenlun essay grading for civil service exam prep: extract scoring points from materials with sources, check hit or missed points, word count and structure, and write feedback comments to Word locally.",
   "homepage": "https://zhiyuanv.com/scorelens.html",
   "repository": {
