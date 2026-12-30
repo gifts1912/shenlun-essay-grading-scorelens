@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "scorelens",
   "displayName": "Shenlun Essay Grading & Feedback · ScoreLens",
-  "version": "0.1.21",
+  "version": "0.1.22",
   "description": "Shenlun essay grading for civil service exam prep: extract scoring points from materials with sources, check hit or missed points, word count and structure, and write feedback comments to Word locally.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
